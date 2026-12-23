@@ -2,7 +2,7 @@
 
 By applying animation effects sensibly, users can enjoy a more efficient, intuitive, and pleasant interface interaction experience.
 
-In VC Hub, when the control has animation properties, the "Animation" column will be displayed in the property bar on the right. Click the setting button to set the animation.
+In VC Hub, when the control has animation properties, the "Animation" column will be displayed in the property bar on the right. Click the setting button to set the animation .
 
 ![alt text](80.png)
 
