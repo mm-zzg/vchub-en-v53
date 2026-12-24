@@ -31,7 +31,10 @@ jobs:
       - name: Deploy on-premise documentation to this repository
         env:
           DOCS_BUILD_MODE: on-premise
-        run: mkdocs gh-deploy --force
+        run: |
+          mkdocs build --site-dir "$RUNNER_TEMP/on-premise-pages/docs"
+          touch "$RUNNER_TEMP/on-premise-pages/docs/.nojekyll"
+          ghp-import --force --push --branch gh-pages "$RUNNER_TEMP/on-premise-pages"
       - name: Deploy SaaS documentation to this repository
         env:
           DOCS_BUILD_MODE: saas
