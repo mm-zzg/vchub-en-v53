@@ -35,6 +35,8 @@ New scripts are disabled by default, you need to enable them manually to execute
 
 If "Record Log" is enabled, click the "View Log" button of the script to display the detailed log information. 
 
+![alt text](36.png)
+
 ![alt text](5.png)
 
 #### **Periodical**
@@ -45,7 +47,7 @@ Periodical scripts are scripts that are triggered at a set frequency and execute
 
 On the "**Scripts**" -> "**Service Script**" page, click the "Periodical" tab, and then click the "Add" button on the upper right corner of the list. 
 
-| **Property**  | **Description**                                               |
+| **Property**   | **Description**                                               |
 |----------------|---------------------------------------------------------------|
 | Name           | The name of the script.                                       |
 | Frequency (ms) | How often the script is executed.                             |

@@ -17,7 +17,7 @@ A **Location** represents one WALM installation. A location contains its own **D
 4. Click **OK**. The location is added in the disabled state. VC Hub generates its connection username and password.
 5. Add the required devices as described below, then enable the location using its status switch before connecting the WALM application.
 
-    ![WALM location list and status switch](2.png)
+    ![alt text](2.png)
 
 The status switch shows whether the location is enabled. It does not indicate whether the external WALM application is connected or publishing data. **Enable All** and **Disable All** apply to all configured WALM locations, including those on other pages.
 

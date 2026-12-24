@@ -9,6 +9,7 @@ The Modbus TCP driver in VC Hub communicates data with devices (typically PLCs, 
     - Device Name: Test1
     - Address: 10.160.100.33
     - Port: 502
+    - Address Base: 0-based
     - Connection timeout (ms): 10000
     - Read data timeout(ms): 5000
     - Write Data Timeout (ms): 2000
@@ -24,6 +25,7 @@ The Modbus TCP driver in VC Hub communicates data with devices (typically PLCs, 
 | Device Name             | The name of the device connection.                  |
 | Address                 | The domain name or IP address of the device.        |
 | Port                    | Port number of the device, default 502.             |
+| Address Base            | The Address Base setting specifies whether Modbus register addresses start at 0 or 1. Select the address base according to the addressing convention used in your Modbus device documentation. |
 | Connection Timeout (ms) | Connection timeout for the device, in milliseconds. |
 | Read Data Timeout (ms)  | Read data timeout for the device, in milliseconds.  |
 | Write Data Timeout (ms) | The device's write data timeout in milli.seconds    |
@@ -37,6 +39,7 @@ The Modbus TCP driver in VC Hub communicates data with devices (typically PLCs, 
  - Name: HoldingRegister1
  - Slave Address: 1
  - Function: Holding register
+ - Address Base: 0-based
  - Start Address: 1
  - Ending Address: 10
  - Data Encoding: Big Endian
@@ -47,11 +50,12 @@ The Modbus TCP driver in VC Hub communicates data with devices (typically PLCs, 
 
 **Configuration Fields**
 
-| **Name**     | **Description**                                                                                                              |
+| **Name**       | **Description**                                             |
 |----------------|-------------------------------------------------------------|
 | Name           | Name of the frame.                                          |
 | Slave Address  | Slave address of the frame.                                 |
 | Function       | The memory area of the frame.                               |
+| Address Base   | Address Base displays the address base configured on the Modbus device. This value is read-only and cannot be changed here.                                 |
 | Start Address  | The start address of the frame.                             |
 | Ending Address | The end address of the frame.                               |
 | Data Encoding  | The data encoding method of the frame (Displayed only when the memory area is an input register, hold register).     |

@@ -17,7 +17,7 @@ On the Historical Alarm control, you can select a history bank for data filterin
 
 **Properties of the Popup**
 
-| **Name**            | **Description**      |
+| **Name**            | **Description**     |
 |---------------------|---------------------|
 | Name                | The name of the alarm history storage.  |
 | Type                | Drop down selections containing: Database and Remote.   When Database is selected for Type, in the Database Connection field, select a locally created database. When Remote is selected, you need to select the remote node as well as the remote alarm history storage.   |
@@ -34,7 +34,7 @@ The following is displayed when “Remote” is selected as the type:
 | **Name**             | **Description**    |
 |----------------------|--------------------|
 | Name                 | The name of the alarm history storage.  |
-| Type                 | Drop down selections containing: Database and Remote.   When Database is selected for Type, in the Database Connection field, select a locally created database. When Remote is selected, you need to select the remote node as well as the remote alarm history storage.  |
+| Type                 | Drop down selections containing: Database and Remote. When Database is selected for Type, in the Database Connection field, select a locally created database. When Remote is selected, you need to select the remote node as well as the remote alarm history storage.  |
 | Remote Node          | Drop down to select a node name that forms a networking with the current node.    |
 | Remote Alarm Storage | Depending on the remote node selected, the alarm history storage created under that node is displayed.   |
 | Query Only           | Default is turned off. When it is turned on, only remote alarms can be queried, and new alarms generated at the remote node will not be stored in the database; if it is turned off, new alarms generated at the remote node will be stored in the database. The database mentioned here refers to the database used by the remote alarm history storage. |

@@ -1,6 +1,6 @@
 # Redundant configuration synchronization
 
-Before two VC Hub nodes are configured for redundancy, you need to make sure that the engineering data, network configuration and node names on both nodes are consistent. We can export the project in the project management page of the master node and then import it to the backup node.
+Before two VC Hub nodes are configured for redundancy, you need to make sure that the engineering data, network configuration and node names on both nodes are consistent. We can export the worksapce in the worksapce management page of the master node and then import it to the backup node.
 
 ![alt text](10.png)
 

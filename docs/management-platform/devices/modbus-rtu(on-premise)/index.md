@@ -12,6 +12,7 @@ The Modbus RTU driver in VC Hub communicates data with devices (typically PLCs, 
     - Data Bits: 8
     - Stop Bits: 1 bit
     - Parity: None
+    - Address Base: 0-based
     - Connection Timeout (ms): 10000
     - Read Data Timeout (ms): 5000
     - Write Data Timeout (ms): 2000
@@ -29,6 +30,7 @@ The Modbus RTU driver in VC Hub communicates data with devices (typically PLCs, 
    | Data Bits               | The data bits of the device.                          |
    | Stop Bits               | The stop bit of the device.                           |
    | Parity                  | The parity of the device.                             |
+   | Address Base            | The Address Base setting specifies whether Modbus register addresses start at 0 or 1. Select the address base according to the addressing convention used in your Modbus device documentation. |
    | Connection Timeout (ms) | Connection timeout of the device in milliseconds.     |
    | Read Data Timeout (ms)  | Read data timeout of the device in milliseconds       |
    |Write Data Timeout (ms) | The device's write data timeout in milliseconds.      |
@@ -44,6 +46,7 @@ The Modbus RTU driver in VC Hub communicates data with devices (typically PLCs, 
  - Name: HoldingRegister1
  - Slave Address: 1
  - Function: Holding Register
+ - Address Base: 0-based
  - Start Address: 1
  - Endind Address: 11
  - Data Encoding: Big Endian
@@ -59,6 +62,7 @@ The Modbus RTU driver in VC Hub communicates data with devices (typically PLCs, 
    | Name           | Name of the frame connection.      |
    | Slave Address  | Slave address of the frame.     |
    | Function       | The memory area of the frame.   |
+   | Address Base   | Address Base displays the address base configured on the Modbus device. This value is read-only and cannot be changed here.   |
    | Start Address  | The start address of the frame.    |
    | Ending Address | The end address of the frame.      |
    | Data Encoding  | The data encoding method of the frame.   |

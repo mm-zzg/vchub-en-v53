@@ -13,14 +13,14 @@ Notification scheduling is used to manage and set the schedule for sending alarm
 
 **Properties**
 
-| **Name**       | **Description**                                                                                                                                                                                                                                                                        |
-|----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Name           | Schedule Name, required and must be unique.                                                                                                                                                                                                                                            |
-| Description    | Description of the schedule, optional.                                                                                                                                                                                                                                                 |
-| Timezone       | Time zone for the schedule to run.                                                                                                                                                                                                                                                     |
-| Ignore Holiday | Whether to pause notifications during holidays.                                                                                                                                                                                                                                        |
-| Schedule       | Users can set specific time periods within regular days (such as weekdays) for sending notifications. Multiple time periods can be selected, with precise settings down to the exact hours, minutes, and seconds.                                                                      |
-| Start          | Set the start time for the schedule to take effect.                                                                                                                                                                                                                                    |
+| **Name**       | **Description**     |
+|----------------|---------------------|
+| Name           | Schedule Name, required and must be unique.  |
+| Description    | Description of the schedule, optional. |
+| Timezone       | Time zone for the schedule to run.  |
+| Ignore Holiday | Whether to pause notifications during holidays. |
+| Schedule       | Users can set specific time periods within regular days (such as weekdays) for sending notifications. Multiple time periods can be selected, with precise settings down to the exact hours, minutes, and seconds.     |
+| Start          | Set the start time for the schedule to take effect.  |
 | End            | - No end time:The schedule will continue to execute until manually disabled or modified. <br>- End:Set the end time for the schedule to expire.  |
 
 4.Once the setup is complete, click the "OK" button to finish adding the new configuration.
@@ -36,11 +36,11 @@ Notification scheduling is used to manage and set the schedule for sending alarm
 
 **Properties**
 
-| **Name**    | **Description**                                                                                             |
-|-------------|-------------------------------------------------------------------------------------------------------------|
-| Name        | Schedule Name, required and must be unique.                                                                 |
-| Description | Description of the schedule, optional.                                                                      |
-| Timezone    | Time zone for the schedule to run.                                                                          |
+| **Name**    | **Description**                         |
+|-------------|-----------------------------------------|
+| Name        | Schedule Name, required and must be unique.     |
+| Description | Description of the schedule, optional.  |
+| Timezone    | Time zone for the schedule to run.    |
 | Date Range  | - Satrt Date: Holiday Start Time <br>- End Date: Holiday End Time   | 
 
 4.Once the settings are complete, click the '**OK**' button to finish adding.

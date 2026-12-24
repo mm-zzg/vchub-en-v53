@@ -25,6 +25,8 @@ If HSTS is disabled, VC Hub can operate without a user-configured certificate. T
 
 Click "View Certificate" to view the certificate details. Users can also upload a new TLS certificate or generate a new self-signed certificate. The new certificate takes effect immediately after configuration.
 
+![alt text](23.png)
+
 ## Redundancy and Networking Certificate
 
 By default, no certificate is configured. Users can upload a TLS certificate or generate a new self-signed certificate. The new certificate takes effect immediately after configuration.

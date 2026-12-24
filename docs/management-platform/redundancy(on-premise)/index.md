@@ -6,6 +6,15 @@ VC Hub supports master and backup, which means that two identical devices are ru
 
 The master and backup nodes will communicate with each other via TCP/IP. The master node will listen to port 8099 (8099 is the default port, which is configurable). The backup node establishes a connection to port 8099 on which the master node is listening.
 
+!!! Notes
+    Redundancy and networking use the same port. 
+    
+    Please configure the port in **Network**.
+
+    ![alt text](image-1.png)
+   
+Configure the ports of the Master Node on the Backup Node.
+
 ![alt text](1.png)
 
 ## **Status Monitoring**
@@ -28,7 +37,7 @@ Redundant node authorization:
 
 | **Node Authorization** | **Description**|
 |------------------------|----------------|
-| Unknown                | No authorization information for the redundant node has been obtained.                  |
+| Unknown                | No authorization information for the redundant node has been obtained.                |
 | Match                  | The authorization modules of the licenses of the primary and backup nodes match.        |
 | Mismatch               | The authorization modules of the licenses of the primary and backup nodes do not match. |
 
