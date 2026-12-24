@@ -328,6 +328,7 @@ nav:
                                       - management-platform/databases/database-connection/postgresql.md
                                       - management-platform/databases/database-connection/sqlite.md
                                       - management-platform/databases/database-connection/influxdb.md
+                                      - management-platform/databases/database-connection/clickhouse.md
                                       - management-platform/databases/database-connection/query-exceptions.md
                             - History Database:
                                       - management-platform/databases/history-database/index.md

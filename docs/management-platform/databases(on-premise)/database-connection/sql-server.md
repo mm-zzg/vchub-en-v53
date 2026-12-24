@@ -3,12 +3,12 @@
 On this page, we will demonstrate how to connect VC Hub to SQL Server. 
 
 1. On the "**Databases**" -> "**Database Connection**" page, click the "Add" button. 
-    ![alt text](6.png)
+    ![alt text](1.png)
 2. In the following window, select SQL Server and click the "Next" button. 
     ![alt text](10.png)
 3. Get the SQL Server connection string information, such as the following two formats:
 
-    User ID=sa;Password=admin@12345;Server=localhost,1433;Database=scada-history;encrypt=true;TrustServerCertificate=true;; jdbc:sqlserver
+    UserID=sa;Password=admin@12345;Server=localhost,1433;Database=scada-history;encrypt=true;TrustServerCertificate=true;; jdbc:sqlserver
 
     jdbc:sqlserver://localhost:1433;database=scada-history;user=sa;password=admin@12345;encrypt=true;TrustServerCertificate=true;
 
@@ -19,7 +19,7 @@ On this page, we will demonstrate how to connect VC Hub to SQL Server.
      - Name: Demo
      - Host: localhost
      - Port: 1433
-     - Database Name: scada-history
+     - Database Name: history
      - UserName: sa
      - Password: admin@12345 
      - Extension Properties: encrypt=true;TrustServerCertificate=true;

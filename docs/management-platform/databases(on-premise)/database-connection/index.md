@@ -11,7 +11,7 @@ Before creating a connection to an external database, configure a dedicated acco
 3. Depending on the selected database type, different configuration screens will be displayed.<br>
     When MySQL, SQL Server, PostgreSQL is selected, the following configuration screen is displayed: 
     ![alt text](3.png)<br>
-    When InfluxDB is selected, the following configuration screen is displayed:
+    When InfluxDB or ClickHouse is selected, the following configuration screen is displayed:
     ![alt text](4.png)<br>
     When SQLite is selected, the following configuration screen is displayed:
     ![alt text](5.png)

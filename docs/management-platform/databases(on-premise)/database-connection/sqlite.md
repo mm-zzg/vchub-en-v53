@@ -3,7 +3,7 @@
 On this page, we will demonstrate how to connect VC Hub to SQLite.
 
 1. On the "**Databases**" -> "**Database Connection**" page, click the "Add" button. 
-    ![alt text](6.png)
+    ![alt text](1.png)
 2. In the following pop-up window, select SQLite and click the Next button.
     ![alt text](16.png)
 3. Enter the following information in the configuration interface (Note: The following data is only an example, please fill in according to the actual situation).
