@@ -344,7 +344,8 @@ nav:
                                                 - management-platform/databases/database-table-reference/tag-table-reference/index.md
                                                 - management-platform/databases/database-table-reference/tag-table-reference/relational-database-table-schema.md
                                                 - management-platform/databases/database-table-reference/tag-table-reference/influxDB-table-schema.md
-
+                  - Networking:
+                            - management-platform/networking/index.md
                   - Redundancy:
                             - management-platform/redundancy/index.md
                             - management-platform/redundancy/configuration.md
@@ -358,6 +359,7 @@ nav:
                             - management-platform/security/permission.md
                             - management-platform/security/access-level.md
                             - management-platform/security/password-policy.md
+                            - management-platform/security/open-api.md
                             - Identity Provider:
                                       - management-platform/security/identity-provider/index.md
                                       - management-platform/security/identity-provider/user-attribute-mapping.md
@@ -365,9 +367,7 @@ nav:
                                       - management-platform/security/identity-provider/test-login-and-logout.md
                                       - management-platform/security/identity-provider/troubleshooting.md
                                       - management-platform/security/identity-provider/azure-AD-integration.md
-                                      - management-platform/security/identity-provider/integrates-with-OAuth0.md
-
-                            - management-platform/security/open-api.md
+                                      - management-platform/security/identity-provider/integrates-with-OAuth0.md                           
                   - AI:
                             - management-platform/ai/index.md
                             - Model:
