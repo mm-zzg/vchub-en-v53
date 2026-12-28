@@ -1,4 +1,4 @@
-# Node Configuration
+# Node Settings
 
 Click on **Node** -> **Node Settings** to configure the current node information. This page is mainly used to configure the node's name, web server port.
 
