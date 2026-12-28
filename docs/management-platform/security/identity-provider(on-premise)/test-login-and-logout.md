@@ -6,7 +6,7 @@ After configuring the Identity Provider, you can use the **Login Test** to verif
 
 ##  Login Test
 
-1. Click the ”Security“->”Identity Provider“  menu。
+1. Click the "Security"->"Identity Provider" menu。
 
     ![alt text](../1.png)
 
@@ -24,7 +24,7 @@ After configuring the Identity Provider, you can use the **Login Test** to verif
 
 After testing the login, you may not want to remain logged in. You can use the test logout feature to sign out.
 
-After clicking the **"Test Logout "** button, the current page will display the Identity Provider list.
+After clicking the **"Test Logout"** button, the current page will display the Identity Provider list.
 
 ![alt text](41.png)
 

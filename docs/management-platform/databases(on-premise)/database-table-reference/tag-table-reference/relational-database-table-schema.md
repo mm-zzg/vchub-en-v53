@@ -8,11 +8,11 @@ By adopting a common structure, users can seamlessly switch between supported re
 
 The Tag History Repository typically utilizes at least three distinct database tables
 
-| **Table Name**| **Description** | **Column References** |
-|--------------------|-----------|----------------------|
-| ScadaProviderMapping                                                | Registry of historical data source nodes and repository names, used to identify the origins of historical data. | ScadaTagMapping.ProviderId = ScadaProviderMapping.Id  ScadaTagHistory.ProviderId = ScadaProviderMapping.Id  ScadaTagHistory_X_X_X.ProviderId = ScadaProviderMapping.Id |
-| ScadaTagMapping                                                     | Registry of historical data tags and tag value types, used to register tags and provide tag IDs. | ScadaTagHistory.TagId = ScadaTagMapping.Id  ScadaTagHistory_X_X_X.TagId = ScadaTagMapping.Id |
-| ScadaTagHistory                                                     | This table stores raw tag historical data. When the historical database configuration is set to non-partitioned mode, the data is saved in this table. |    |
+| **Table Name**     | **Description** | **Column References** |
+|--------------------|-----------------|-----------------------|
+| ScadaProviderMapping  | Registry of historical data source nodes and repository names, used to identify the origins of historical data. | ScadaTagMapping.ProviderId = ScadaProviderMapping.Id  ScadaTagHistory.ProviderId = ScadaProviderMapping.Id  ScadaTagHistory_X_X_X.ProviderId = ScadaProviderMapping.Id |
+| ScadaTagMapping  | Registry of historical data tags and tag value types, used to register tags and provide tag IDs. | ScadaTagHistory.TagId = ScadaTagMapping.Id  ScadaTagHistory_X_X_X.TagId = ScadaTagMapping.Id |
+| ScadaTagHistory| This table stores raw tag historical data. When the historical database configuration is set to non-partitioned mode, the data is saved in this table. |    |
 | ScadaTagHistory_{**ProvideId**}_{**PartitonSize**}_{**DateKey**}    | This table stores raw tag historical data. When the historical database configuration is set to partitioned mode, the data is saved in this table.  There will be multiple tables that fit this format depending on:   <br>**ProviderId** (ScadaProviderMapping.Id)  <br>**PartitonSize**(day、week、month、quarter、halfyear、year)  <br>**DateKey**(DateKey calculated based on the current time and partition size.) |     |
 | ScadaTagPreProcessed_{**ProvideId**}_{**WindowSize**}_{**DateKey**} | This table stores preprocessed data. When the historical repository configuration enables preprocessing, the raw data is stored in this table according to the preprocessing settings. Multiple tables may follow this format, depending on the specific configuration <br> **ProviderId**(ScadaProviderMapping.Id)  <br>**WindowSize**  (Historical database configuration)  <br>**DateKey** (Grouped by original data timestamp using the `yyyyMM` format) ||
 
@@ -100,12 +100,12 @@ For example, if the time window is set to **2 minutes**, the system will aggrega
 
 The partition key is calculated by applying the system’s partitioning rules to the timestamp of each historical data record. Depending on the partition type—such as daily, monthly, or hourly—the timestamp is transformed into a key that identifies the corresponding partition
 
-| **Partition Type** | **Calculate Rule**                                                                                      |
-|--------------------|---------------------------------------------------------------------------------------------------------|
+| **Partition Type** | **Calculate Rule**                        |
+|--------------------|-------------------------------------------|
 | day                | Historical tag values are recorded using UTC time formatted as `yyyyMMdd`.  **20241105**                |
 | week               | Weeks start on **Monday**. Week index is calculated from **January 1st**, starting at `1`.  **202445**  |
-| month              | UTC time is formatted as `yyyyMM`.   **202411**                                                         |
-| quarter            | UTC time is formatted as `yyyyQ`, where `Q` ranges from `1` to `4`.  **20244**                          |
+| month              | UTC time is formatted as `yyyyMM`.   **202411**      |
+| quarter            | UTC time is formatted as `yyyyQ`, where `Q` ranges from `1` to `4`.  **20244** |
 | halfyear           | UTC time is formatted as `yyyyH`, where `H` is `1` for the first half and `2` for the second. **20242** |
-| year               | UTC time is formatted as `yyyy`.  **2024**                                                              |
+| year               | UTC time is formatted as `yyyy`.  **2024**     |
 

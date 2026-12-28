@@ -187,7 +187,7 @@ nav:
                   - installation/windows-environment.md
                   - installation/linux-environment.md
                   - installation/typical-architecture-selection-guide.md
-                  # - installation/setup-service-running-user.md
+                  - installation/setup-service-running-user.md
                   - installation/branding-and-theming.md
         - Quick Start:
                   - quick-start-guide/index.md
@@ -376,16 +376,20 @@ nav:
                                       - management-platform/ai/prompt/index.md
                             - Using AI:
                                       - management-platform/ai/using-ai/index.md
-                  - Password Reset:
-                            - management-platform/password-reset/index.md
-                  - Node Configuration:
-                            - management-platform/node-configuration/index.md
-                  - Certificate Management:
-                            - management-platform/certificate-management/index.md
-                  - MQTT Broker:
-                            - management-platform/mqtt-broker/index.md
-                  - Trust Store:
-                            - management-platform/trust-store/index.md
+                  
+                  - Node:
+                            - Node Settings:
+                                      - management-platform/node/node-settings/index.md
+                            - Certificate Management:
+                                      - management-platform/node/certificate-management/index.md
+                            - Password Reset:
+                                      - management-platform/node/password-reset/index.md
+                            - MQTT Broker:
+                                      - management-platform/node/mqtt-broker/index.md
+                            - Trust Store:
+                                      - management-platform/node/trust-store/index.md
+                            - Calendar:
+                                      - management-platform/node/calendar/index.md
                   - Open API:
                             - management-platform/open-api/index.md
                             - management-platform/open-api/api-document-swagger.md

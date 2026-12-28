@@ -1,4 +1,4 @@
-# VC Hub Service Account and File Permissions
+# Service Account and File Access
 
 ## Overview
 

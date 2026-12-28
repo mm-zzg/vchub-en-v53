@@ -6,7 +6,6 @@
     ![alt text](5.png)
 3. Fill in the configuration and click **"OK** **"** button to save.  
     ![alt text](4.png)
-
 **Configuration Description**
 
 | **Configuration Item** | **Description**  |

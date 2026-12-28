@@ -11,7 +11,7 @@ After successfully installing VC Hub, the **Identity Provider list** will displa
 
 ![alt text](25.png)
 
- **Note:** Only **one** Identity Provider of type **Local** is allowed. 
+ **Note:** Only **one** Identity Provider is allowed. 
 
 ## Add a Local Identity Provider
 
@@ -46,9 +46,9 @@ You are allowed to create multiple **OpenID Connect** type Identity Providers.
 | Redirect URL  | After OpenID Connect authentication succeeds or fails, the Identity Provider will redirect the user's browser to the VC Hub URL.  |
 | Client Id     | The unique identifier assigned by the Identity Provider to each OpenID Connect client application.  |
 | Client Secret | The confidential credentials used to authenticate the OpenID Connect client, equivalent to a "password".  |
+| Session Timeout        | Defines the maximum duration of a user session. When the session expires, the user must log in again. |
 | Scope        | Through scopes, VC Hub tells the Identity Provider which user information it needs access to.  <br>For example:  <br>![alt text](31.png) <br>This means that VC Hub is requesting access to the user's roles and email address. |
-
-
+| Session Sync    | Synchronizes the VC Hub session with the Identity Provider (IdP) session. When the IdP session expires or the user logs out from the IdP, the VC Hub session is also terminated. |
 
 ## Important Nodes
 

@@ -114,10 +114,6 @@ If you see the message **"Failed to install libice6/libsm6. Please try installin
 
 **Note**: If you perform an upgrade installation, a new empty workspace will be created by default. To return to the original workspace, you need to log in to the new workspace first and then manually open the original workspace from the workspace list. 
 
-
-<!--
-Temporarily hidden: non-privileged service accounts are not enabled in the current standard release.
-
 ## **Service Security**
 
 The installer automatically creates or reuses the non-login `vchub` system account and configures the VC Hub systemd service to run under that account. It also grants the service only the application and data directory permissions required at runtime.
@@ -126,7 +122,7 @@ Do not assign a password to `vchub`, add it to the `sudo` group, configure passw
 
 Linux ports below 1024 require additional operating-system permission. Use a port of 1024 or higher whenever possible. If a low port is required, follow the capability-based procedure in [VC Hub Service Account and File Permissions](setup-service-running-user.md#using-ports-below-1024-on-linux); do not run VC Hub as root.
 
--->
+
 
 ## **Uninstallation Steps**
 

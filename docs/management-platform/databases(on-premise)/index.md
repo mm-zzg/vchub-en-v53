@@ -11,4 +11,5 @@
 - [PostgreSQL](database-connection/postgresql.md) (9.0 or above)
 - [SQLite](database-connection/sqlite.md) (3.7 or above)
 - [InfluxDB](database-connection/influxdb.md) (Enterprise Or OSS V1)
+- [ClickHouse](database-connection/clickhouse.md) (26.8 or above)
 
