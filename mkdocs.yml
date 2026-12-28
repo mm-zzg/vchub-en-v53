@@ -377,7 +377,8 @@ nav:
                             - Using AI:
                                       - management-platform/ai/using-ai/index.md
                   
-                  - Node:
+                  - Node:   
+                            - management-platform/node/index.md
                             - Node Settings:
                                       - management-platform/node/node-settings/index.md
                             - Certificate Management:
