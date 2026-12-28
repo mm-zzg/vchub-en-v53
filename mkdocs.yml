@@ -315,9 +315,7 @@ nav:
                             - management-platform/scripts/custom-function.md
                             - management-platform/scripts/schedule.md
                             - management-platform/scripts/log-configuration.md
-                            - management-platform/scripts/using-the-ai-assistant.md
-                  - Networking:
-                            - management-platform/networking/index.md
+                            - management-platform/scripts/using-the-ai-assistant.md   
                   - Databases:
                             - management-platform/databases/index.md
                             - Database Connection:
@@ -351,7 +349,6 @@ nav:
                             - management-platform/redundancy/configuration.md
                             - management-platform/redundancy/synchronization.md
                             - management-platform/redundancy/switch.md
-
                   - Security:
                             - management-platform/security/index.md
                             - management-platform/security/roles-and-users.md
@@ -375,8 +372,7 @@ nav:
                             - Prompt:
                                       - management-platform/ai/prompt/index.md
                             - Using AI:
-                                      - management-platform/ai/using-ai/index.md
-                  
+                                      - management-platform/ai/using-ai/index.md    
                   - Node:   
                             - management-platform/node/index.md
                             - Node Settings:
