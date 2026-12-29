@@ -291,13 +291,6 @@ nav:
                             - management-platform/alarming/alarm-group.md
                             - Alarm Notification:
                                       - management-platform/alarming/alarm-notification/index.md
-                                      - Services:
-                                                - management-platform/alarming/alarm-notification/services/index.md
-                                                - management-platform/alarming/alarm-notification/services/email.md
-                                                - management-platform/alarming/alarm-notification/services/sms-twilio.md
-                                                - management-platform/alarming/alarm-notification/services/sms-alicloud.md
-                                                - management-platform/alarming/alarm-notification/services/wecom.md
-                                                - management-platform/alarming/alarm-notification/services/dingtalk.md
                                       - Messages:
                                                 - management-platform/alarming/alarm-notification/messages/index.md
                                                 - management-platform/alarming/alarm-notification/messages/email.md
@@ -364,7 +357,17 @@ nav:
                                       - management-platform/security/identity-provider/test-login-and-logout.md
                                       - management-platform/security/identity-provider/troubleshooting.md
                                       - management-platform/security/identity-provider/azure-AD-integration.md
-                                      - management-platform/security/identity-provider/integrates-with-OAuth0.md                           
+                                      - management-platform/security/identity-provider/integrates-with-OAuth0.md   
+                  - Services:  
+                           - management-platform/services/index.md
+                           - management-platform/services/calendar.md
+                           - Notification Services:
+                                       - management-platform/services/notification-services/index.md
+                                       - management-platform/services/notification-services/email.md
+                                       - management-platform/services/notification-services/sms-twilio.md
+                                       - management-platform/services/notification-services/sms-alicloud.md
+                                       - management-platform/services/notification-services/wecom.md
+                                       - management-platform/services/notification-services/dingtalk.md
                   - AI:
                             - management-platform/ai/index.md
                             - Model:
@@ -385,8 +388,6 @@ nav:
                                       - management-platform/node/mqtt-broker/index.md
                             - Trust Store:
                                       - management-platform/node/trust-store/index.md
-                            - Calendar:
-                                      - management-platform/node/calendar/index.md
                   - Open API:
                             - management-platform/open-api/index.md
                             - management-platform/open-api/api-document-swagger.md
