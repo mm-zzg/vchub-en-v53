@@ -112,3 +112,50 @@ SQL Query in each database only support the following data types.
 ## **InfluxDB**
 
 supports all data types.
+
+## **ClickHouse**
+
+| **Data Type** | **Description** |
+|---------------|-----------------|
+| Bool | Boolean value |
+| Int8 | Signed 8-bit integer |
+| Int16 | Signed 16-bit integer |
+| Int32 | Signed 32-bit integer |
+| Int64 | Signed 64-bit integer |
+| Int128 | Signed 128-bit integer |
+| Int256 | Signed 256-bit integer |
+| UInt8 | Unsigned 8-bit integer |
+| UInt16 | Unsigned 16-bit integer |
+| UInt32 | Unsigned 32-bit integer |
+| UInt64 | Unsigned 64-bit integer |
+| UInt128 | Unsigned 128-bit integer |
+| UInt256 | Unsigned 256-bit integer |
+| Float32 | 32-bit floating-point number |
+| Float64 | 64-bit floating-point number |
+| BFloat16 | 16-bit brain floating-point number |
+| Decimal(P, S) | Fixed-point decimal with precision P and scale S |
+| Decimal32(S) | 32-bit fixed-point decimal |
+| Decimal64(S) | 64-bit fixed-point decimal |
+| Decimal128(S) | 128-bit fixed-point decimal |
+| Decimal256(S) | 256-bit fixed-point decimal |
+| String | Variable-length string type |
+| FixedString(N) | Fixed-length string type |
+| Date | Date type |
+| Date32 | Extended-range date type |
+| DateTime([timezone]) | Date and time with optional time zone |
+| DateTime32([timezone]) | Alias normalized to DateTime by ClickHouse |
+| DateTime64(precision, [timezone]) | Date and time with fractional-second precision and optional time zone |
+| Time | Time type |
+| Time64(precision) | Time with fractional-second precision |
+| UUID | Universally unique identifier type |
+| IPv4 | IPv4 address type |
+| IPv6 | IPv6 address type |
+| Enum8 | 8-bit enumeration type |
+| Enum16 | 16-bit enumeration type |
+| Tuple(T1, T2, ...) | Tuple containing values of multiple types |
+| Nullable(T) | Nullable wrapper for a type |
+| LowCardinality(T) | Dictionary-encoded wrapper for a type |
+| JSON | Semi-structured JSON type |
+| Dynamic | Type that can hold values of different types |
+| Point | Point geometry |
+| SimpleAggregateFunction(function, type) | Simplified aggregate function state type |
