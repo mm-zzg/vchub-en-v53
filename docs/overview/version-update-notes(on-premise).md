@@ -14,6 +14,16 @@
 
 ## New Features
 
+#### 5.3.X
+
+- **Report:** Introduced a new Reporting solution to replace the legacy AR Report, featuring parameter configuration, data source management, a report designer, scheduled report generation, and version management with the ability to switch between and restore previous versions.
+- **Calendar:** Added calendar management to define working days and non-working days for report scheduling.
+- **Notification Services:** Consolidated alarm notifications, password reset emails, and report delivery under a centralized Notification Services feature, replacing the separate Alarm Notification Service and Password Reset Email Service.
+- **Script Network Access:** Added network access control for scripts with two modes: WhiteList and Unrestricted. In WhiteList mode, administrators can manage allowed hostnames to restrict script access to specified network resources. Unrestricted mode allows scripts to access local network services and the public Internet.
+- **Modbus Communication With TLS Support:** Added TLS support for secure Modbus communication.
+- **VC Hub runs with least privilege:** Improved security by running VC Hub services with the minimum permissions required.
+- **ClickHouse:** Integrated ClickHouse for storing and querying historical data and historical alarms.
+
 #### 5.2.X
 
 !!! Warning

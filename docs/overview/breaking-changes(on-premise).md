@@ -1,5 +1,19 @@
 # Breaking Changes
 
+## Breaking changes in 5.3
+
+#### Breaking Change 1: Reports from Previous Versions Are Not Compatible with the New Reporting Solution
+
+- **Impact**: Existing reports created in previous versions cannot be used with the new Reporting solution.
+- **Change**: The previous reporting feature has been replaced by a new Reporting solution with a redesigned report structure and configuration.
+- **Solution**: Recreate your existing reports using the new Report Designer, manually migrate the required report content, and reconfigure the Report Viewer controls in your projects to use the new reports.
+
+#### Breaking Change 2: Script Network Access Restrictions
+
+- **Impact**: After upgrading, existing scripts that access external network resources may fail if the required hostnames are not included in the Allowed Hostnames list.
+- **Change**: Script Network Access is introduced with two modes: WhiteList and Unrestricted. WhiteList is enabled by default, restricting scripts to accessing only the hostnames configured in the Allowed Hostnames list.
+- **Solution**: Before running existing scripts after the upgrade, review their network access requirements and add all required hostnames to the Allowed Hostnames list. Alternatively, switch the access mode to Unrestricted if unrestricted network access is required.
+
 ## Breaking changes in 5.1
 
 #### Breaking Change 1: System.Security.login requires the pagePath parameter

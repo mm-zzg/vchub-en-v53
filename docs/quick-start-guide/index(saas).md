@@ -4,6 +4,7 @@
 
 1. Log in to the Solutions Platform.
 2. Click **Apps** in the left navigation menu, then click **VC Hub App** on the right to open the app details page.
+  ![alt text](41.png)
 3. Select a package and click **Enable**.
 4. Click **Home** in the left navigation menu, then click **VC Hub App** on the right, as shown below.
   ![alt text](40.png)
