@@ -4,8 +4,8 @@ Used to configure the email sending service for alarm notifications.
 
 ## Create Email (SMTP) Service
 
-1. Click "**Alarming**" -> "**Alarm Notifications**" -> "**Services**" to open the “**Services**” list page.
-    ![alt text](2.png)
+1. Click "**Services**" -> "**Notification Services**" to open the "**Notification Services**" list page.
+
 2. Click the "Add" button. In the new pop-up window, select "Email (SMTP)".
     ![alt text](1.png)
 3. Click "Next" to enter the detailed configuration window. 
@@ -17,16 +17,16 @@ Used to configure the email sending service for alarm notifications.
 
 | **Name**          | **Description**   |
 |-------------------|-------------------|
-| Name              | Notification service name.                                                       |
-| Description       | Notification service description.                                                |
-| From Address      | Email account required for sending emails.                                       |
-| SMTP Server       | SMTP server address required for sending emails.                                 |
-| Secure Connection | SMTP server secure connection method.                                            |
-| SMTP Port         | SMTP server port address.                                                        |
+| Name              | Notification service name.   |
+| Description       | Notification service description.  |
+| From Address      | Email account required for sending emails.   |
+| SMTP Server       | SMTP server address required for sending emails.  |
+| Secure Connection | SMTP server secure connection method.  |
+| SMTP Port         | SMTP server port address.  |
 | User Name         | User name for logging into the SMTP server (usually the sender’s email account). |
 | Password          | Password for logging into the SMTP server (usually the sender’s email password). |
-| SMTP Timeout(ms)  | SMTP server connection timeout.                                                  |
-| Connection Test   | Click the button to test if the email configuration is successful.               |
+| SMTP Timeout(ms)  | SMTP server connection timeout.  |
+| Connection Test   | Click the button to test if the email configuration is successful. |
 
 #### Setting a GMAIL Password
 
